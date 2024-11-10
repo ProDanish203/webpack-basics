@@ -24,3 +24,5 @@
 */.yarnrc.yaml
 */.yarnrc.json
 
+config.bat
+node_modules

@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
-    "build": "SET NODE_ENV='production' & webpack",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon src/index.js",
+    "build": "node init && SET NODE_ENV='production' & webpack",
     "serve": "webpack serve"
   },
   "keywords": [],
